@@ -36,3 +36,7 @@ SHA-256 outputs:
 - build/ko.html: 95979ce998559d699b21d04df0d9863df817e7c11ac755eb1d678936100f7604
 
 Actual Chromium file navigation was blocked: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/p15-check/mirror/docs/history/build/ko.html. Independently loaded the generated HTML as an offline set_content fixture; 12/12 combinations (3 languages × light/dark × 360/1280 px) satisfied html lang, single main/h1, 4 sections, 11 evidence links, no horizontal overflow, first Tab focus on link, and language href inspection. No navigation, production, Qt UI, screen-reader, or full visual comparison validated. No real URL or policy change was attempted.
+
+### Exact committed native probe re-test
+
+Re-read GitHub probe.cpp blob 66fcd334a11c1d42bf081c210784ed89c494e6e1 and fixture.c blob 3439a7994fac6ef6a17a31e14dae553dbc7626ed; both match local git hash-object. Compiled the exact committed probe with `g++ -std=c++17 -Wall -Wextra -I mirror/src mirror/docs/history/probes/probe.cpp mirror/src/visualizer.cpp -o probe2`. Compile exit 0 with the same -Wparentheses warning. `./probe2` produced call_edge=1 intra_function_edge=0 malformed_has_no_edge=1 and exit 1. Running the probe without fixture.asm produced "fixture.asm missing", exit 2; this is the new probe's input guard, not a product CLI error test. The original native CFG and GUI gates are still incomplete.

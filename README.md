@@ -77,6 +77,12 @@ The `thedecoder-ide` provides a premium, high-performance environment for binary
 
 ---
 
+## Integrated development history / 통합 개발기 / 統合開発記録
+
+- [KO / EN / JA development history](docs/history/history.md) — single Markdown source.
+- [Implementation and measured verification log](docs/history/development-log.md).
+- Build the isolated static pages with `node docs/history/build.mjs` (Node 22.16.0 and TypeScript 5.8.3); test with `node docs/history/test.mjs`. This is separate from the C++/Qt build.
+
 ## Author / 제작자
 - **Rheehose (Rhee Creative)**
 - **Website**: [https://rheehose.com](https://rheehose.com)
