@@ -1,4 +1,4 @@
-# Development log — integrated history checkpoint
+# Development log · integrated history checkpoint
 
 2026-12-04 · original main 53355959059ff11a4b8ac1b8d0f224ebb427539b · partial, not a release.
 

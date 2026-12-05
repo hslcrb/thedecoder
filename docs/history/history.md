@@ -1,4 +1,4 @@
-# thedecoder — 통합 개발 기록 / Integrated development history / 統合開発記録
+# thedecoder · 통합 개발 기록 / Integrated development history / 統合開発記録
 
 ## ko
 ### E01 출발과 분석 경로
