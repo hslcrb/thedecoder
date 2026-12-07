@@ -1,7 +1,6 @@
 # thedecoder (v6.0)
 
 **The Monster-Grade Binary Analyzer & Disassembler / 몬스터 등급 바이너리 분석기 및 역어셈블러**
- 래퍼
 
 `thedecoder`는 `objdump`를 래핑하는 C++ 콘솔 툴 및 Qt 기반 GUI(IDE)입니다. 바이너리 파일을 입력으로 받아 어셈블리 텍스트(`.asm`)로 출력합니다.
 `thedecoder` is a C++ console tool and Qt-based GUI (IDE) that wraps `objdump`. It takes binary files as input and outputs assembly text (`.asm`).
@@ -14,8 +13,7 @@
 - **Python Reversing Suite (v5.0+)**: Automated PyInstaller extraction and decompilation bridge.
 - **Interpreted Mode (v5.0+)**: Support for JS, Ruby, and other high-level bytecode.
 - **Synchronized Scrolling (v6.0)**: Perfect pixel-sync line numbers for the best viewing experience.
-- **Bilingual Interface**: Seamless Korean and English support.
- / 한영병기 문서화 완비.
+- **Bilingual Interface**: Korean and English support. / 한국어·영어 인터페이스와 문서.
 
 ## Requirements / 요구 사양
 - CMake 3.5+
@@ -89,12 +87,12 @@ The `thedecoder-ide` provides a premium, high-performance environment for binary
 - **Copyright**: (C) 2008-2026 Rheehose (Rhee Creative)
 
 ## Contributing / 기여하기
-We welcome contributions to make "thedecoder" even more powerful! Please refer to the [CONTRIBUTING.md](file:///home/rheehose/문서/rheeworks_nt/thedecoder/CONTRIBUTING.md) file for guidelines.
-"thedecoder"를 더 강력하게 만들기 위한 기여를 환영합니다! 가이드라인은 [CONTRIBUTING.md](file:///home/rheehose/문서/rheeworks_nt/thedecoder/CONTRIBUTING.md) 파일을 참조하십시오.
+We welcome contributions to make "thedecoder" even more powerful! Please refer to the [CONTRIBUTING.md](CONTRIBUTING.md) file for guidelines.
+"thedecoder"를 더 강력하게 만들기 위한 기여를 환영합니다! 가이드라인은 [CONTRIBUTING.md](CONTRIBUTING.md) 파일을 참조하십시오.
 
 ## License / 라이선스
-Apache 2.0 License. See the [LICENSE](file:///home/rheehose/문서/rheeworks_nt/thedecoder/LICENSE) file for details.
-All external software components are acknowledged in the [NOTICE](file:///home/rheehose/문서/rheeworks_nt/thedecoder/NOTICE) file.
+Apache 2.0 License. See the [LICENSE](LICENSE) file for details.
+All external software components are acknowledged in the [NOTICE](NOTICE) file.
 
 ---
 (C) Rheehose (Rhee Creative) 2008-2026
